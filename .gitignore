@@ -1,0 +1,16 @@
+.venv/
+.env
+.streamlit/secrets.toml
+__pycache__/
+.ruff_cache/
+*.py[cod]
+*.csv
+*.xlsx
+*.joblib
+*.pkl
+*.pyz
+*.zip
+dist/
+*.log
+*.html
+.ipynb_checkpoints/

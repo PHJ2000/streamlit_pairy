@@ -1,14 +1,10 @@
-import streamlit as st
+"""python test.py로 로컬 회귀 검사 실행."""
 
-st.sidebar.header('로그인') 
+import unittest
+from pathlib import Path
 
-user_id = st.sidebar.text_input('아이디 입력',value='streamlit',max_chars=15) 
-
-user_password = st.sidebar.text_input('패스워드 입력', value='',type='password') 
-
-
-st.subheader('환영합니다')
-
-
-새로 고쳤음
-또 고침
+if __name__ == "__main__":
+    tests = unittest.defaultTestLoader.discover(str(Path(__file__).parent / "tests"))
+    raise SystemExit(
+        not unittest.TextTestRunner(verbosity=2).run(tests).wasSuccessful()
+    )
